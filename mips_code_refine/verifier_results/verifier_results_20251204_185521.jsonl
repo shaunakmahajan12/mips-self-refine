@@ -1,0 +1,150 @@
+{"task_id": "boolq_0", "dataset": "boolq", "passed": false, "details": "pred=no, gold=yes"}
+{"task_id": "boolq_1", "dataset": "boolq", "passed": true, "details": "pred=yes, gold=yes"}
+{"task_id": "boolq_10", "dataset": "boolq", "passed": true, "details": "pred=no, gold=no"}
+{"task_id": "boolq_11", "dataset": "boolq", "passed": true, "details": "pred=no, gold=no"}
+{"task_id": "boolq_12", "dataset": "boolq", "passed": true, "details": "pred=no, gold=no"}
+{"task_id": "boolq_13", "dataset": "boolq", "passed": true, "details": "pred=yes, gold=yes"}
+{"task_id": "boolq_14", "dataset": "boolq", "passed": true, "details": "pred=yes, gold=yes"}
+{"task_id": "boolq_15", "dataset": "boolq", "passed": true, "details": "pred=no, gold=no"}
+{"task_id": "boolq_16", "dataset": "boolq", "passed": true, "details": "pred=no, gold=no"}
+{"task_id": "boolq_17", "dataset": "boolq", "passed": true, "details": "pred=yes, gold=yes"}
+{"task_id": "boolq_18", "dataset": "boolq", "passed": true, "details": "pred=yes, gold=yes"}
+{"task_id": "boolq_19", "dataset": "boolq", "passed": true, "details": "pred=yes, gold=yes"}
+{"task_id": "boolq_2", "dataset": "boolq", "passed": true, "details": "pred=yes, gold=yes"}
+{"task_id": "boolq_20", "dataset": "boolq", "passed": true, "details": "pred=yes, gold=yes"}
+{"task_id": "boolq_21", "dataset": "boolq", "passed": true, "details": "pred=yes, gold=yes"}
+{"task_id": "boolq_22", "dataset": "boolq", "passed": false, "details": "pred=no, gold=yes"}
+{"task_id": "boolq_23", "dataset": "boolq", "passed": true, "details": "pred=no, gold=no"}
+{"task_id": "boolq_24", "dataset": "boolq", "passed": true, "details": "pred=yes, gold=yes"}
+{"task_id": "boolq_25", "dataset": "boolq", "passed": false, "details": "pred=no, gold=yes"}
+{"task_id": "boolq_26", "dataset": "boolq", "passed": true, "details": "pred=yes, gold=yes"}
+{"task_id": "boolq_27", "dataset": "boolq", "passed": false, "details": "pred=no, gold=yes"}
+{"task_id": "boolq_28", "dataset": "boolq", "passed": true, "details": "pred=yes, gold=yes"}
+{"task_id": "boolq_29", "dataset": "boolq", "passed": false, "details": "pred=yes, gold=no"}
+{"task_id": "boolq_3", "dataset": "boolq", "passed": true, "details": "pred=yes, gold=yes"}
+{"task_id": "boolq_4", "dataset": "boolq", "passed": true, "details": "pred=no, gold=no"}
+{"task_id": "boolq_5", "dataset": "boolq", "passed": false, "details": "pred=yes, gold=no"}
+{"task_id": "boolq_6", "dataset": "boolq", "passed": true, "details": "pred=no, gold=no"}
+{"task_id": "boolq_7", "dataset": "boolq", "passed": true, "details": "pred=no, gold=no"}
+{"task_id": "boolq_8", "dataset": "boolq", "passed": false, "details": "pred=no, gold=yes"}
+{"task_id": "boolq_9", "dataset": "boolq", "passed": true, "details": "pred=yes, gold=yes"}
+{"task_id": "gsm8k_0", "dataset": "gsm8k", "passed": true, "details": "pred=72, gold=72"}
+{"task_id": "gsm8k_1", "dataset": "gsm8k", "passed": true, "details": "pred=10, gold=10"}
+{"task_id": "gsm8k_10", "dataset": "gsm8k", "passed": true, "details": "pred=121, gold=121"}
+{"task_id": "gsm8k_11", "dataset": "gsm8k", "passed": true, "details": "pred=5, gold=5"}
+{"task_id": "gsm8k_12", "dataset": "gsm8k", "passed": true, "details": "pred=85, gold=85"}
+{"task_id": "gsm8k_13", "dataset": "gsm8k", "passed": true, "details": "pred=35, gold=35"}
+{"task_id": "gsm8k_14", "dataset": "gsm8k", "passed": true, "details": "pred=5, gold=5"}
+{"task_id": "gsm8k_15", "dataset": "gsm8k", "passed": true, "details": "pred=448000, gold=448000"}
+{"task_id": "gsm8k_16", "dataset": "gsm8k", "passed": true, "details": "pred=800, gold=800"}
+{"task_id": "gsm8k_17", "dataset": "gsm8k", "passed": true, "details": "pred=43, gold=43"}
+{"task_id": "gsm8k_18", "dataset": "gsm8k", "passed": true, "details": "pred=16, gold=16"}
+{"task_id": "gsm8k_19", "dataset": "gsm8k", "passed": true, "details": "pred=16, gold=16"}
+{"task_id": "gsm8k_2", "dataset": "gsm8k", "passed": true, "details": "pred=5, gold=5"}
+{"task_id": "gsm8k_20", "dataset": "gsm8k", "passed": true, "details": "pred=38, gold=38"}
+{"task_id": "gsm8k_21", "dataset": "gsm8k", "passed": true, "details": "pred=1080, gold=1080"}
+{"task_id": "gsm8k_22", "dataset": "gsm8k", "passed": true, "details": "pred=7, gold=7"}
+{"task_id": "gsm8k_23", "dataset": "gsm8k", "passed": true, "details": "pred=5, gold=5"}
+{"task_id": "gsm8k_24", "dataset": "gsm8k", "passed": true, "details": "pred=62, gold=62"}
+{"task_id": "gsm8k_25", "dataset": "gsm8k", "passed": true, "details": "pred=110, gold=110"}
+{"task_id": "gsm8k_26", "dataset": "gsm8k", "passed": true, "details": "pred=400, gold=400"}
+{"task_id": "gsm8k_27", "dataset": "gsm8k", "passed": true, "details": "pred=400, gold=400"}
+{"task_id": "gsm8k_28", "dataset": "gsm8k", "passed": true, "details": "pred=8, gold=8"}
+{"task_id": "gsm8k_29", "dataset": "gsm8k", "passed": true, "details": "pred=1000, gold=1000"}
+{"task_id": "gsm8k_3", "dataset": "gsm8k", "passed": true, "details": "pred=42, gold=42"}
+{"task_id": "gsm8k_30", "dataset": "gsm8k", "passed": true, "details": "pred=6, gold=6"}
+{"task_id": "gsm8k_31", "dataset": "gsm8k", "passed": true, "details": "pred=1200, gold=1200"}
+{"task_id": "gsm8k_32", "dataset": "gsm8k", "passed": true, "details": "pred=10, gold=10"}
+{"task_id": "gsm8k_33", "dataset": "gsm8k", "passed": true, "details": "pred=34, gold=34"}
+{"task_id": "gsm8k_34", "dataset": "gsm8k", "passed": true, "details": "pred=5250, gold=5250"}
+{"task_id": "gsm8k_35", "dataset": "gsm8k", "passed": true, "details": "pred=36, gold=36"}
+{"task_id": "gsm8k_36", "dataset": "gsm8k", "passed": true, "details": "pred=15, gold=15"}
+{"task_id": "gsm8k_37", "dataset": "gsm8k", "passed": true, "details": "pred=5, gold=5"}
+{"task_id": "gsm8k_38", "dataset": "gsm8k", "passed": true, "details": "pred=9, gold=9"}
+{"task_id": "gsm8k_39", "dataset": "gsm8k", "passed": true, "details": "pred=15, gold=15"}
+{"task_id": "gsm8k_4", "dataset": "gsm8k", "passed": true, "details": "pred=624, gold=624"}
+{"task_id": "gsm8k_40", "dataset": "gsm8k", "passed": true, "details": "pred=476, gold=476"}
+{"task_id": "gsm8k_41", "dataset": "gsm8k", "passed": true, "details": "pred=500, gold=500"}
+{"task_id": "gsm8k_42", "dataset": "gsm8k", "passed": true, "details": "pred=99, gold=99"}
+{"task_id": "gsm8k_43", "dataset": "gsm8k", "passed": true, "details": "pred=60, gold=60"}
+{"task_id": "gsm8k_44", "dataset": "gsm8k", "passed": true, "details": "pred=300, gold=300"}
+{"task_id": "gsm8k_45", "dataset": "gsm8k", "passed": true, "details": "pred=99, gold=99"}
+{"task_id": "gsm8k_46", "dataset": "gsm8k", "passed": true, "details": "pred=1920, gold=1920"}
+{"task_id": "gsm8k_47", "dataset": "gsm8k", "passed": true, "details": "pred=15, gold=15"}
+{"task_id": "gsm8k_48", "dataset": "gsm8k", "passed": true, "details": "pred=10, gold=10"}
+{"task_id": "gsm8k_49", "dataset": "gsm8k", "passed": true, "details": "pred=48, gold=48"}
+{"task_id": "gsm8k_5", "dataset": "gsm8k", "passed": true, "details": "pred=35, gold=35"}
+{"task_id": "gsm8k_50", "dataset": "gsm8k", "passed": true, "details": "pred=5, gold=5"}
+{"task_id": "gsm8k_51", "dataset": "gsm8k", "passed": true, "details": "pred=160, gold=160"}
+{"task_id": "gsm8k_52", "dataset": "gsm8k", "passed": true, "details": "pred=5, gold=5"}
+{"task_id": "gsm8k_53", "dataset": "gsm8k", "passed": true, "details": "pred=36, gold=36"}
+{"task_id": "gsm8k_54", "dataset": "gsm8k", "passed": true, "details": "pred=11, gold=11"}
+{"task_id": "gsm8k_55", "dataset": "gsm8k", "passed": true, "details": "pred=75, gold=75"}
+{"task_id": "gsm8k_56", "dataset": "gsm8k", "passed": true, "details": "pred=45, gold=45"}
+{"task_id": "gsm8k_57", "dataset": "gsm8k", "passed": true, "details": "pred=2, gold=2"}
+{"task_id": "gsm8k_58", "dataset": "gsm8k", "passed": true, "details": "pred=320, gold=320"}
+{"task_id": "gsm8k_59", "dataset": "gsm8k", "passed": false, "details": "pred=85, gold=120"}
+{"task_id": "gsm8k_6", "dataset": "gsm8k", "passed": true, "details": "pred=48, gold=48"}
+{"task_id": "gsm8k_7", "dataset": "gsm8k", "passed": true, "details": "pred=16, gold=16"}
+{"task_id": "gsm8k_8", "dataset": "gsm8k", "passed": true, "details": "pred=41, gold=41"}
+{"task_id": "gsm8k_9", "dataset": "gsm8k", "passed": true, "details": "pred=990, gold=990"}
+{"task_id": "601", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "602", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "603", "dataset": "mbpp", "passed": false, "details": "TimeoutError: Infinite Loop detected"}
+{"task_id": "604", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "605", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "606", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "607", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "608", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "609", "dataset": "mbpp", "passed": false, "details": "Traceback (most recent call last):\n  File \"/Users/shaunakmahajan/Documents/SBU Academics/SBU Fall 25/AMS 585 - Self Refine/mips-research-gemini/mips_code_refine/mips_self_refine/pipeline/train_verifier.py\", line 82, in _unsafe_exec\n    exec(full_src, local_scope)\n  File \"<string>\", line 22, in <module>\nAssertionError\n"}
+{"task_id": "610", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "611", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "612", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "613", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "614", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "615", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "616", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "617", "dataset": "mbpp", "passed": false, "details": "Traceback (most recent call last):\n  File \"/Users/shaunakmahajan/Documents/SBU Academics/SBU Fall 25/AMS 585 - Self Refine/mips-research-gemini/mips_code_refine/mips_self_refine/pipeline/train_verifier.py\", line 82, in _unsafe_exec\n    exec(full_src, local_scope)\n  File \"<string>\", line 22, in <module>\nAssertionError\n"}
+{"task_id": "618", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "619", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "620", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "621", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "622", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "623", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "624", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "625", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "626", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "627", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "628", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "629", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "630", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "631", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "632", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "633", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "634", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "635", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "636", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "637", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "638", "dataset": "mbpp", "passed": false, "details": "Traceback (most recent call last):\n  File \"/Users/shaunakmahajan/Documents/SBU Academics/SBU Fall 25/AMS 585 - Self Refine/mips-research-gemini/mips_code_refine/mips_self_refine/pipeline/train_verifier.py\", line 82, in _unsafe_exec\n    exec(full_src, local_scope)\n  File \"<string>\", line 17, in <module>\nAssertionError\n"}
+{"task_id": "639", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "640", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "641", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "642", "dataset": "mbpp", "passed": false, "details": "Traceback (most recent call last):\n  File \"/Users/shaunakmahajan/Documents/SBU Academics/SBU Fall 25/AMS 585 - Self Refine/mips-research-gemini/mips_code_refine/mips_self_refine/pipeline/train_verifier.py\", line 82, in _unsafe_exec\n    exec(full_src, local_scope)\n  File \"<string>\", line 15, in <module>\nAssertionError\n"}
+{"task_id": "643", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "644", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "645", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "646", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "647", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "648", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "649", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "650", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "651", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "652", "dataset": "mbpp", "passed": false, "details": "Traceback (most recent call last):\n  File \"/Users/shaunakmahajan/Documents/SBU Academics/SBU Fall 25/AMS 585 - Self Refine/mips-research-gemini/mips_code_refine/mips_self_refine/pipeline/train_verifier.py\", line 82, in _unsafe_exec\n    exec(full_src, local_scope)\n  File \"<string>\", line 26, in <module>\nAssertionError\n"}
+{"task_id": "653", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "654", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "655", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "656", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "657", "dataset": "mbpp", "passed": false, "details": "Traceback (most recent call last):\n  File \"/Users/shaunakmahajan/Documents/SBU Academics/SBU Fall 25/AMS 585 - Self Refine/mips-research-gemini/mips_code_refine/mips_self_refine/pipeline/train_verifier.py\", line 82, in _unsafe_exec\n    exec(full_src, local_scope)\n  File \"<string>\", line 32, in <module>\nAssertionError\n"}
+{"task_id": "658", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "659", "dataset": "mbpp", "passed": true, "details": "All tests passed"}
+{"task_id": "660", "dataset": "mbpp", "passed": true, "details": "All tests passed"}

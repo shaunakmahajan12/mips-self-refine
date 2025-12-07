@@ -1,0 +1,10 @@
+.env
+
+__pycache__/
+*.pyc
+
+data_store/
+*_executor.py  
+
+mips_env/
+venv/

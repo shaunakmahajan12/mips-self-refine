@@ -1,0 +1,12 @@
+datasets>=2.20.0
+numpy>=1.24.0
+google-generativeai>=0.3.0   # REQUIRED: To talk to Gemini
+python-dotenv>=1.0.0         # REQUIRED: To load API keys from .env
+
+matplotlib>=3.7.0
+seaborn>=0.12.0              
+
+# Utilities
+tqdm>=4.65.0               
+joblib>=1.3.0                
+
