@@ -35,7 +35,7 @@ Outputs land in `reasoner_outputs/reasoner_generations_<timestamp>.jsonl`.
 
 - Verify the latest run (executes MBPP code in a short sandbox and parses answers for GSM8K/BoolQ):
 ```bash
-python -m mips_code_refine.mips_self_refine.pipeline.train_verifier
+python -m mips_code_refine.mips_self_refine.pipeline.evaluate_results
 ```
 Results are written to `verifier_results/verifier_results_<timestamp>.jsonl` with an accuracy summary in stdout.
 
