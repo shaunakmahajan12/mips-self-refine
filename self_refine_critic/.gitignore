@@ -1,0 +1,11 @@
+# Secrets
+config/API_KEY.txt
+.env
+
+# Environment / caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/

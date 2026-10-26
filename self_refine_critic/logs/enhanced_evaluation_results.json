@@ -1,0 +1,93 @@
+{
+  "confidence_intervals": {
+    "accuracy": {
+      "mean": 0.9205833333333333,
+      "std": 0.07794188540188131,
+      "ci_lower": 0.75,
+      "ci_upper": 1.0,
+      "ci_range": "0.921 \u00b1 0.153",
+      "ci_interval": "[0.750, 1.000]"
+    },
+    "precision": {
+      "mean": 0.8639609307359308,
+      "std": 0.13208210574327778,
+      "ci_lower": 0.5714285714285714,
+      "ci_upper": 1.0,
+      "ci_range": "0.864 \u00b1 0.259",
+      "ci_interval": "[0.571, 1.000]"
+    },
+    "recall": {
+      "mean": 1.0,
+      "std": 0.0,
+      "ci_lower": 1.0,
+      "ci_upper": 1.0,
+      "ci_range": "1.000 \u00b1 0.000",
+      "ci_interval": "[1.000, 1.000]"
+    },
+    "f1": {
+      "mean": 0.921230807341953,
+      "std": 0.0820548902901079,
+      "ci_lower": 0.7272727272727273,
+      "ci_upper": 1.0,
+      "ci_range": "0.921 \u00b1 0.161",
+      "ci_interval": "[0.727, 1.000]"
+    },
+    "brier_score": {
+      "mean": 0.1929086661218655,
+      "std": 0.01938386502412611,
+      "ci_lower": 0.15815064209356422,
+      "ci_upper": 0.23528418238334234,
+      "ci_range": "0.193 \u00b1 0.038",
+      "ci_interval": "[0.158, 0.235]"
+    }
+  },
+  "calibration_results": {
+    "ece": 0.052085385255729096,
+    "brier_score": 0.19336616646578977,
+    "isotonic_deviation": 0.33120724096325815,
+    "fraction_of_positives": [
+      0.0,
+      0.5,
+      0.6666666666666666
+    ],
+    "mean_predicted_value": [
+      0.3868123932584866,
+      0.5243462731981645,
+      0.6521859852583511
+    ]
+  },
+  "complexity_results": {
+    "SVM (C=0.1, the critic)": {
+      "accuracy": 0.9166666666666666,
+      "f1_score": 0.9230769230769231,
+      "training_time": 0.0038161277770996094,
+      "inference_time": 0.00021505355834960938,
+      "training_memory": 0.42754364013671875,
+      "model_size": 5.8203125
+    },
+    "SVM (C=1.0)": {
+      "accuracy": 0.9166666666666666,
+      "f1_score": 0.9230769230769231,
+      "training_time": 0.003615140914916992,
+      "inference_time": 0.0002009868621826172,
+      "training_memory": 0.42633819580078125,
+      "model_size": 5.8203125
+    },
+    "Random Forest": {
+      "accuracy": 0.75,
+      "f1_score": 0.7692307692307693,
+      "training_time": 0.21115398406982422,
+      "inference_time": 0.0030710697174072266,
+      "training_memory": 0.2573719024658203,
+      "model_size": 100
+    },
+    "Logistic Regression": {
+      "accuracy": 0.9166666666666666,
+      "f1_score": 0.9230769230769231,
+      "training_time": 0.0067691802978515625,
+      "inference_time": 0.00021576881408691406,
+      "training_memory": 0.5684480667114258,
+      "model_size": 5.8203125
+    }
+  }
+}

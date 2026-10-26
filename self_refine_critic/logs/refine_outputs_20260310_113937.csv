@@ -1,0 +1,202 @@
+prompt,original_answer,feedback,revised_answer,needs_improvement
+What is the use of a for loop?,[ERROR],[ERROR],[ERROR],1
+"How does social media influence political decision-making in the context of modern democratic systems, considering both algorithmic bias and echo chambers?",[ERROR],[ERROR],[ERROR],1
+What is recursion in programming?,[ERROR],[ERROR],[ERROR],1
+"How do attention mechanisms improve model performance in transformer architectures, particularly in handling long-range dependencies and computational efficiency?",[ERROR],[ERROR],[ERROR],1
+What is the use of Git?,[ERROR],[ERROR],[ERROR],1
+What is a transformer in NLP and how does it differ from traditional RNN architectures in terms of parallelization and attention mechanisms?,[ERROR],[ERROR],[ERROR],1
+What is supervised learning?,[ERROR],[ERROR],[ERROR],1
+"How does photosynthesis work in C4 plants compared to C3 plants, and what are the evolutionary advantages of each pathway?",[ERROR],[ERROR],[ERROR],1
+What is PCA in ML?,[ERROR],[ERROR],[ERROR],1
+How does few-shot learning work in practice when dealing with domain adaptation and catastrophic forgetting in neural networks?,[ERROR],[ERROR],[ERROR],1
+"What are the implications of artificial general intelligence on economic systems, considering both automation and new job creation?",[ERROR],[ERROR],[ERROR],1
+What is the difference between list and tuple in Python?,[ERROR],[ERROR],[ERROR],1
+"What are the challenges in implementing AI in robotics, particularly in terms of real-time decision making and physical world interaction?",[ERROR],[ERROR],[ERROR],1
+What causes earthquakes?,[ERROR],[ERROR],[ERROR],1
+What is the capital of India?,[ERROR],[ERROR],[ERROR],1
+What is the square root of 81?,[ERROR],[ERROR],[ERROR],1
+"How might AI revolutionize drug discovery and development, considering both target identification and clinical trial optimization?",[ERROR],[ERROR],[ERROR],1
+Explain Newton's third law of motion.,[ERROR],[ERROR],[ERROR],1
+"What are the challenges in implementing AI in cultural preservation, especially in handling diverse cultural contexts and ethical considerations?",[ERROR],[ERROR],[ERROR],1
+"What are the implications of AI in personal privacy, particularly in the context of data collection and algorithmic transparency?",[ERROR],[ERROR],[ERROR],1
+What is a hallucination in LLMs?,[ERROR],[ERROR],[ERROR],1
+What are the key challenges in developing explainable AI systems that can provide both technical and human-interpretable explanations?,[ERROR],[ERROR],[ERROR],1
+What is a black hole?,[ERROR],[ERROR],[ERROR],1
+How many moons does Jupiter have?,[ERROR],[ERROR],[ERROR],1
+What is the full form of URL?,[ERROR],[ERROR],[ERROR],1
+"What are the challenges in implementing AI in art restoration, considering both style preservation and historical accuracy?",[ERROR],[ERROR],[ERROR],1
+"How might AI impact healthcare accessibility in rural areas, considering both technological and infrastructural limitations?",[ERROR],[ERROR],[ERROR],1
+What is prompt engineering?,[ERROR],[ERROR],[ERROR],1
+What is the Turing Test?,[ERROR],[ERROR],[ERROR],1
+Describe the process of developing a voice recognition system that can handle multiple accents and background noise.,[ERROR],[ERROR],[ERROR],1
+What does HTML stand for?,[ERROR],[ERROR],[ERROR],1
+What is the boiling point of water in Celsius?,[ERROR],[ERROR],[ERROR],1
+Define LangChain.,[ERROR],[ERROR],[ERROR],1
+What is the purpose of the liver?,[ERROR],[ERROR],[ERROR],1
+"How might climate change affect global food security in the next decade, considering both agricultural adaptation and distribution systems?",[ERROR],[ERROR],[ERROR],1
+"What are the implications of AI in agricultural technology, particularly in precision farming and resource optimization?",[ERROR],[ERROR],[ERROR],1
+"How might AI improve accessibility for people with disabilities, considering both physical and cognitive assistance needs?",[ERROR],[ERROR],[ERROR],1
+"What are the challenges in implementing AI in healthcare diagnostics, especially in terms of regulatory compliance and clinical validation?",[ERROR],[ERROR],[ERROR],1
+"Compare the environmental impact of electric vs. hydrogen vehicles, considering both production and operational phases.",[ERROR],[ERROR],[ERROR],1
+Define global warming.,[ERROR],[ERROR],[ERROR],1
+What is few-shot prompting?,[ERROR],[ERROR],[ERROR],1
+What are the challenges in regulating AI technology across different jurisdictions while maintaining innovation?,[ERROR],[ERROR],[ERROR],1
+"What are the challenges in implementing real-time AI systems in critical infrastructure, considering both latency and reliability?",[ERROR],[ERROR],[ERROR],1
+How might AI impact cultural diversity in global media production and consumption?,[ERROR],[ERROR],[ERROR],1
+Define SQL.,[ERROR],[ERROR],[ERROR],1
+"Explain the concept of transfer learning in neural networks, particularly in domain adaptation and knowledge preservation.",[ERROR],[ERROR],[ERROR],1
+What is Pinecone used for?,[ERROR],[ERROR],[ERROR],1
+"What are the challenges in making AI systems more trustworthy, especially in high-stakes decision making?",[ERROR],[ERROR],[ERROR],1
+"What are the implications of AI in creative industries, particularly in terms of copyright and artistic authenticity?",[ERROR],[ERROR],[ERROR],1
+Define unsupervised learning.,[ERROR],[ERROR],[ERROR],1
+What is the capital of France?,[ERROR],[ERROR],[ERROR],1
+What is clustering?,[ERROR],[ERROR],[ERROR],1
+Name a primary color.,[ERROR],[ERROR],[ERROR],1
+"Describe the potential impact of AI on music composition, considering both creative assistance and copyright issues.",[ERROR],[ERROR],[ERROR],1
+"How does blockchain technology work in supply chain management, particularly in tracking and verification?",[ERROR],[ERROR],[ERROR],1
+"How might AI impact social relationships in the digital age, considering both connection and isolation?",[ERROR],[ERROR],[ERROR],1
+What are LLM embeddings?,[ERROR],[ERROR],[ERROR],1
+"Describe the process of fine-tuning a large language model for a specific domain, including data selection and evaluation.",[ERROR],[ERROR],[ERROR],1
+What is the tallest mountain on Earth?,[ERROR],[ERROR],[ERROR],1
+What is cosine similarity?,[ERROR],[ERROR],[ERROR],1
+How do contrastive learning methods work in self-supervised learning scenarios?,[ERROR],[ERROR],[ERROR],1
+Name the longest river in the world.,[ERROR],[ERROR],[ERROR],1
+Explain merge conflict.,[ERROR],[ERROR],[ERROR],1
+"Describe the potential impact of AI on food production, considering both efficiency and sustainability.",[ERROR],[ERROR],[ERROR],1
+"What are the challenges in implementing AI in disaster response, particularly in real-time decision making and resource allocation?",[ERROR],[ERROR],[ERROR],1
+"What are the challenges in implementing AI in developing countries, considering both infrastructure and cultural factors?",[ERROR],[ERROR],[ERROR],1
+"How might space exploration benefit life on Earth, particularly in terms of technological spin-offs and resource discovery?",[ERROR],[ERROR],[ERROR],1
+What is the capital of Brazil?,[ERROR],[ERROR],[ERROR],1
+Who was Albert Einstein?,[ERROR],[ERROR],[ERROR],1
+Describe the process of developing a recommendation system that balances personalization with diversity.,[ERROR],[ERROR],[ERROR],1
+What is a binary tree?,[ERROR],[ERROR],[ERROR],1
+"What are the ethical implications of AI in military applications, particularly in autonomous weapons systems?",[ERROR],[ERROR],[ERROR],1
+Explain the greenhouse effect.,[ERROR],[ERROR],[ERROR],1
+What is RAG (retrieval augmented generation)?,[ERROR],[ERROR],[ERROR],1
+"How might virtual reality change education in the next decade, considering both accessibility and effectiveness?",[ERROR],[ERROR],[ERROR],1
+"Describe the potential impact of AI on democracy, particularly in terms of information dissemination and decision making.",[ERROR],[ERROR],[ERROR],1
+What causes seasons to change?,[ERROR],[ERROR],[ERROR],1
+"Describe how renewable energy could transform urban infrastructure, considering both technical and social aspects.",[ERROR],[ERROR],[ERROR],1
+What is vector search?,[ERROR],[ERROR],[ERROR],1
+What is cloud computing?,[ERROR],[ERROR],[ERROR],1
+When did the Cold War end?,[ERROR],[ERROR],[ERROR],1
+Who invented the telephone?,[ERROR],[ERROR],[ERROR],1
+"Define accuracy, precision, recall.",[ERROR],[ERROR],[ERROR],1
+What is the Great Barrier Reef?,[ERROR],[ERROR],[ERROR],1
+"Explain the concept of model interpretability in deep learning, particularly in high-stakes applications.",[ERROR],[ERROR],[ERROR],1
+"How might AI improve weather forecasting, especially in predicting extreme weather events?",[ERROR],[ERROR],[ERROR],1
+How do GANs generate realistic images?,[ERROR],[ERROR],[ERROR],1
+What is a function in Python?,[ERROR],[ERROR],[ERROR],1
+What is the capital of Canada?,[ERROR],[ERROR],[ERROR],1
+"What are the potential impacts of quantum computing on current encryption methods, particularly in terms of security and privacy?",[ERROR],[ERROR],[ERROR],1
+"What are the key considerations in AI model security, especially in adversarial attack scenarios?",[ERROR],[ERROR],[ERROR],1
+What is the function of the lungs?,[ERROR],[ERROR],[ERROR],1
+What are the limitations of current computer vision systems in real-world applications?,[ERROR],[ERROR],[ERROR],1
+"What are the challenges in implementing smart city technology, considering both technical and social aspects?",[ERROR],[ERROR],[ERROR],1
+Who discovered gravity?,[ERROR],[ERROR],[ERROR],1
+What is stemming?,[ERROR],[ERROR],[ERROR],1
+"What are the implications of AI in sports analytics, particularly in performance prediction and strategy optimization?",[ERROR],[ERROR],[ERROR],1
+"How might AI transform the future of communication, considering both human-AI interaction and human-human interaction?",[ERROR],[ERROR],[ERROR],1
+What is a neural network?,[ERROR],[ERROR],[ERROR],1
+"What are the implications of AI in oceanography, particularly in climate modeling and marine conservation?",[ERROR],[ERROR],[ERROR],1
+"How might quantum computing revolutionize drug discovery, especially in molecular simulation?",[ERROR],[ERROR],[ERROR],1
+"Explain the concept of AI in quantum physics, particularly in quantum state estimation and control.",[ERROR],[ERROR],[ERROR],1
+"Explain the concept of AI ethics in business, considering both corporate responsibility and consumer protection.",[ERROR],[ERROR],[ERROR],1
+Explain attention mechanism.,[ERROR],[ERROR],[ERROR],1
+Describe the process of developing a robust NLP pipeline for low-resource languages.,[ERROR],[ERROR],[ERROR],1
+"What are the implications of AI in historical research, particularly in document analysis and interpretation?",[ERROR],[ERROR],[ERROR],1
+"Describe the potential impact of AI on urban mobility, considering both efficiency and equity.",[ERROR],[ERROR],[ERROR],1
+"What are the key components of a modern AI architecture, particularly in terms of scalability and maintainability?",[ERROR],[ERROR],[ERROR],1
+Describe the potential impact of brain-computer interfaces on human cognition and communication.,[ERROR],[ERROR],[ERROR],1
+"How might AI transform the legal system, particularly in terms of case analysis and decision support?",[ERROR],[ERROR],[ERROR],1
+"Explain the role of AI in combating climate change, considering both mitigation and adaptation strategies.",[ERROR],[ERROR],[ERROR],1
+What is JSON?,[ERROR],[ERROR],[ERROR],1
+"What are the challenges in making AI systems more inclusive, particularly in terms of bias and accessibility?",[ERROR],[ERROR],[ERROR],1
+"What are the challenges in implementing AI in space exploration, especially in autonomous navigation and resource utilization?",[ERROR],[ERROR],[ERROR],1
+What is mitosis?,[ERROR],[ERROR],[ERROR],1
+How does federated learning protect user privacy while maintaining model performance?,[ERROR],[ERROR],[ERROR],1
+Explain the concept of AI literacy in modern education systems.,[ERROR],[ERROR],[ERROR],1
+What is the purpose of the heart?,[ERROR],[ERROR],[ERROR],1
+"How might AI transform the fashion industry, particularly in terms of sustainability and personalization?",[ERROR],[ERROR],[ERROR],1
+Define machine learning.,[ERROR],[ERROR],[ERROR],1
+"What are the challenges in implementing AI in edge devices, considering both computational constraints and real-time requirements?",[ERROR],[ERROR],[ERROR],1
+"What are the challenges in making AI systems more transparent, particularly in terms of decision explanation and accountability?",[ERROR],[ERROR],[ERROR],1
+Who was the first President of the United States?,[ERROR],[ERROR],[ERROR],1
+"Explain how transformer models handle long-range dependencies in text, particularly in document-level understanding.",[ERROR],[ERROR],[ERROR],1
+Define democracy.,[ERROR],[ERROR],[ERROR],1
+What causes tides?,[ERROR],[ERROR],[ERROR],1
+What is the atomic number of oxygen?,[ERROR],[ERROR],[ERROR],1
+"How might AI transform the gaming industry, particularly in terms of procedural generation and adaptive difficulty?",[ERROR],[ERROR],[ERROR],1
+Explain context window in LLMs.,[ERROR],[ERROR],[ERROR],1
+"Explain the concept of AI in archaeological discovery, particularly in site prediction and artifact analysis.",[ERROR],[ERROR],[ERROR],1
+What is the capital of Australia?,[ERROR],[ERROR],[ERROR],1
+How is token count calculated?,[ERROR],[ERROR],[ERROR],1
+When did humans first land on the Moon?,[ERROR],[ERROR],[ERROR],1
+Name the largest mammal on Earth.,[ERROR],[ERROR],[ERROR],1
+What is zero-shot learning?,[ERROR],[ERROR],[ERROR],1
+How many legs does an octopus have?,[ERROR],[ERROR],[ERROR],1
+What is the speed of sound?,[ERROR],[ERROR],[ERROR],1
+What is OpenAI's GPT?,[ERROR],[ERROR],[ERROR],1
+"Explain the concept of AI bias and its societal impact, particularly in terms of fairness and representation.",[ERROR],[ERROR],[ERROR],1
+"What are the implications of AI in education accessibility, considering both technological and pedagogical aspects?",[ERROR],[ERROR],[ERROR],1
+Explain k-means algorithm.,[ERROR],[ERROR],[ERROR],1
+What is Gemini API?,[ERROR],[ERROR],[ERROR],1
+"How might AI improve language translation, particularly in handling cultural context and idiomatic expressions?",[ERROR],[ERROR],[ERROR],1
+What is the bag of words model?,[ERROR],[ERROR],[ERROR],1
+"What are the key considerations in deploying AI models at scale, particularly in terms of reliability and cost?",[ERROR],[ERROR],[ERROR],1
+Explain the concept of sustainable technology.,[ERROR],[ERROR],[ERROR],1
+Explain the concept of responsible AI development.,[ERROR],[ERROR],[ERROR],1
+"Describe the potential impact of AI on wildlife conservation, particularly in terms of monitoring and protection.",[ERROR],[ERROR],[ERROR],1
+What is the national animal of the USA?,[ERROR],[ERROR],[ERROR],1
+"How might AI improve emergency response systems, especially in resource allocation and decision making?",[ERROR],[ERROR],[ERROR],1
+How does active learning improve model efficiency?,[ERROR],[ERROR],[ERROR],1
+Define artificial intelligence.,[ERROR],[ERROR],[ERROR],1
+What is the powerhouse of the cell?,[ERROR],[ERROR],[ERROR],1
+Who wrote Romeo and Juliet?,[ERROR],[ERROR],[ERROR],1
+"Explain the concept of digital privacy in the age of big data, particularly in terms of personal information protection.",[ERROR],[ERROR],[ERROR],1
+Explain overfitting in machine learning.,[ERROR],[ERROR],[ERROR],1
+"How might AI transform the future of work, considering both automation and new job creation?",[ERROR],[ERROR],[ERROR],1
+Who painted the Sistine Chapel?,[ERROR],[ERROR],[ERROR],1
+Name a country in Africa.,[ERROR],[ERROR],[ERROR],1
+"How might AI transform the entertainment industry, particularly in content creation and distribution?",[ERROR],[ERROR],[ERROR],1
+"Explain the ethical considerations in developing autonomous vehicles, especially in terms of safety and decision making.",[ERROR],[ERROR],[ERROR],1
+What is the chemical formula for water?,[ERROR],[ERROR],[ERROR],1
+What is the fastest land animal?,[ERROR],[ERROR],[ERROR],1
+"What are the potential risks and benefits of gene editing technology, particularly in terms of human applications?",[ERROR],[ERROR],[ERROR],1
+What is a vector database?,[ERROR],[ERROR],[ERROR],1
+"What are the challenges in making AI systems more accessible, particularly for users with disabilities?",[ERROR],[ERROR],[ERROR],1
+Explain the concept of model distillation in machine learning.,[ERROR],[ERROR],[ERROR],1
+What is an API?,[ERROR],[ERROR],[ERROR],1
+What is the output of 2 ** 3 in Python?,[ERROR],[ERROR],[ERROR],1
+"How might AI transform urban planning, particularly in terms of sustainability and livability?",[ERROR],[ERROR],[ERROR],1
+Explain Ohm's law.,[ERROR],[ERROR],[ERROR],1
+What is fine-tuning in LLMs?,[ERROR],[ERROR],[ERROR],1
+"How might AI affect international relations, particularly in terms of diplomacy and conflict resolution?",[ERROR],[ERROR],[ERROR],1
+"How might AI impact income inequality in the future, considering both technological displacement and new opportunities?",[ERROR],[ERROR],[ERROR],1
+"How might AI transform transportation systems, particularly in terms of efficiency and safety?",[ERROR],[ERROR],[ERROR],1
+What is the function of the kidneys?,[ERROR],[ERROR],[ERROR],1
+When was World War II?,[ERROR],[ERROR],[ERROR],1
+"How does reinforcement learning differ from supervised learning in practice, particularly in terms of exploration and exploitation?",[ERROR],[ERROR],[ERROR],1
+What is the role of DNA?,[ERROR],[ERROR],[ERROR],1
+"What are the implications of AI in environmental conservation, particularly in terms of monitoring and intervention?",[ERROR],[ERROR],[ERROR],1
+When did the Berlin Wall fall?,[ERROR],[ERROR],[ERROR],1
+"How might AI transform the publishing industry, particularly in terms of content creation and distribution?",[ERROR],[ERROR],[ERROR],1
+What is Gemini 1.5 Flash?,[ERROR],[ERROR],[ERROR],1
+How do diffusion models generate high-quality images?,[ERROR],[ERROR],[ERROR],1
+What is the freezing point of water in Fahrenheit?,[ERROR],[ERROR],[ERROR],1
+Explain the concept of AI governance.,[ERROR],[ERROR],[ERROR],1
+Explain the concept of model robustness in machine learning.,[ERROR],[ERROR],[ERROR],1
+Define RESTful services.,[ERROR],[ERROR],[ERROR],1
+"What are the implications of AI in mental health care, particularly in terms of diagnosis and treatment?",[ERROR],[ERROR],[ERROR],1
+"Describe the potential impact of AI on human creativity, considering both assistance and augmentation.",[ERROR],[ERROR],[ERROR],1
+What is a confusion matrix?,[ERROR],[ERROR],[ERROR],1
+"Explain the concept of AI in material science, particularly in discovery and optimization.",[ERROR],[ERROR],[ERROR],1
+"Describe the potential impact of AI on scientific research, particularly in terms of hypothesis generation and validation.",[ERROR],[ERROR],[ERROR],1
+"Explain the concept of AI in climate modeling, particularly in prediction and scenario analysis.",[ERROR],[ERROR],[ERROR],1
+What is a database?,[ERROR],[ERROR],[ERROR],1
+What is BERT?,[ERROR],[ERROR],[ERROR],1
+What is the second planet from the Sun?,[ERROR],[ERROR],[ERROR],1
+What is tokenization in NLP?,[ERROR],[ERROR],[ERROR],1
+"Describe the potential impact of AI on human identity, particularly in terms of digital representation and privacy.",[ERROR],[ERROR],[ERROR],1
+Who is the author of Harry Potter?,[ERROR],[ERROR],[ERROR],1
+"What are the implications of deepfake technology on society, particularly in terms of trust and authenticity?",[ERROR],[ERROR],[ERROR],1

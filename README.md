@@ -16,6 +16,23 @@ Small research harness that runs a Gemini-backed generate → execute → refine
 - `mips_code_refine/mips_self_refine/data/datasets/*.jsonl`: local slices of MBPP, GSM8K, and BoolQ used by default loaders.
 - `mips_code_refine/mips_self_refine/config.py`: knobs for dataset sizes, model name, temperature, rate limits, and self-refine depth.
 - `scripts/`: quick utilities (connectivity check, dataset loader smoke test, plot scripts).
+- `self_refine_critic/`: companion study on critique-driven self-refinement for open-ended questions (see below).
+
+## Companion Study: Critique-Driven Self-Refinement (`self_refine_critic/`)
+
+This study asks how far refinement gets with critique alone, without execution feedback.
+Gemini drafts a short answer, scores it 1-10 against a fixed rubric, and revises drafts scoring 7 or
+below using its own critique. A lightweight scikit-learn critic (scaled TF-IDF plus text features,
+linear SVM) is then trained to predict which drafts need refinement, so the loop can skip the critique call.
+
+| Result (60 prompts, `gemini-3.5-flash`) | Value |
+|---|---|
+| Refinement effect on 32 weak drafts | mean rubric score 6.56 to 8.38 (+1.81), 30 of 32 improved |
+| Learned critic | 65-73% cross-validated accuracy vs. 53% majority baseline |
+
+Takeaway: an LLM's own critique improves answers, but a cheap learned critic is not reliable enough
+to decide when to refine, which is where verifiable execution feedback (above) is stronger. Setup, results, caveats and a 44-test offline suite are in
+[`self_refine_critic/README.md`](self_refine_critic/README.md).
 
 ## Setup
 1) Python ≥3.10 recommended. Install deps:
